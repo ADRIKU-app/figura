@@ -1,0 +1,34 @@
+package com.krakedev.test;
+
+import com.krakedev.figuras.Cuadrado;
+import com.krakedev.figuras.Figura;
+import com.krakedev.figuras.Triangulo;
+
+public class TestFiguras {
+
+	public static void main(String[] args) {
+		
+		Figura figura1 = new Figura();
+		
+		figura1.setNombre("Figura");
+		figura1.setColor("Azul");
+		
+		System.out.println(figura1);
+		
+		Cuadrado cuadrado1 = new Cuadrado();
+		
+		cuadrado1.setNombre("Cuadrado");
+		cuadrado1.setColor("Verde");
+		
+		System.out.println(cuadrado1);
+		
+		Triangulo triangulo1 = new Triangulo();
+		
+		triangulo1.setNombre("Triangulo");
+		triangulo1.setColor("Amarillo");
+		
+		System.out.println(triangulo1);
+
+	}
+
+}

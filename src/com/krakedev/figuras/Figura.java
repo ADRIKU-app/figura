@@ -7,7 +7,7 @@ public class Figura {
 	
 	@Override
 	public String toString() {
-		return "Figura: Nombre: " + nombre + ", Color: " + color;
+		return "Figura = Nombre: " + nombre + ", Color: " + color;
 	}
 	
 	public String getNombre() {
