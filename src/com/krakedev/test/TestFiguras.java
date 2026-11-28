@@ -8,7 +8,7 @@ public class TestFiguras {
 
 	public static void main(String[] args) {
 		
-		Figura figura1 = new Figura("Figura", "Azul");
+		Figura figura1 = new Cuadrado("Cuadrado", "Azul", 2);
 		
 //		figura1.setNombre("Figura");
 //		figura1.setColor("Azul");
@@ -22,7 +22,7 @@ public class TestFiguras {
 		
 		System.out.println(cuadrado1);
 		
-		Triangulo triangulo1 = new Triangulo("Triangulo", "Amarillo");
+		Triangulo triangulo1 = new Triangulo("Triangulo", "Amarillo", 3, 5, 7);
 		
 //		triangulo1.setNombre("Triangulo");
 //		triangulo1.setColor("Amarillo");

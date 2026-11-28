@@ -17,15 +17,15 @@ public class TrianguloRectangulo extends Figura {
 	}
 
 	@Override
-	public double calcularPerimetro() {
+	public int calcularPerimetro() {
 
-		return catetoA + catetoB + hipotenusa;
+		return (int) (catetoA + catetoB + hipotenusa);
 	}
 
 	@Override
 	public double calcularArea() {
 
-		return (catetoA * catetoB) / 2.0;
+		return (catetoA * catetoB) / 2;
 	}
 
 }
