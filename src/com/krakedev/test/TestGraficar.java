@@ -13,9 +13,9 @@ public class TestGraficar {
 
 		Figura figura = new Figura("Figura", "Verde");
 
-		Cuadrado cuadrado = new Cuadrado("Cuadrado", "Naranja");
+		Cuadrado cuadrado = new Cuadrado("Cuadrado", "Naranja", 7);
 
-		Rectangulo rectangulo = new Rectangulo("Rectangulo", "Azul");
+		Rectangulo rectangulo = new Rectangulo("Rectangulo", "Azul", 6, 5);
 
 		graficador.graficar(figura);
 		graficador.graficar(cuadrado);

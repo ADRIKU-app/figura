@@ -15,7 +15,7 @@ public class TestFiguras {
 		
 		System.out.println(figura1);
 		
-		Cuadrado cuadrado1 = new Cuadrado("Cuadrado", "Verde");
+		Cuadrado cuadrado1 = new Cuadrado("Cuadrado", "Verde", 4);
 		
 //		cuadrado1.setNombre("Cuadrado");
 //		cuadrado1.setColor("Verde");

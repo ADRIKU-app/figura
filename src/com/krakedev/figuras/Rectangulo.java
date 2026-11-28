@@ -1,18 +1,29 @@
 package com.krakedev.figuras;
 
-public class Rectangulo extends Figura{
-	
-	public Rectangulo(String nombre, String color) {
+public class Rectangulo extends Figura {
+
+	private int base;
+	private int altura;
+
+	public Rectangulo(String nombre, String color, int base, int altura) {
 
 		super(nombre, color);
+		this.base = base;
+		this.altura = altura;
 
 	}
-	
+
 	@Override
 	public String toString() {
 
 		return super.toString();
 
+	}
+
+	public int calcularPerimetro() {
+
+		return 2 * base + 2 * altura;
+		
 	}
 
 }
