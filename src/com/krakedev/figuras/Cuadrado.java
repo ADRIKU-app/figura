@@ -17,6 +17,7 @@ public class Cuadrado extends Figura {
 		return super.toString();
 	}
 
+	@Override
 	public int calcularPerimetro() {
 
 		return 4 * lado;
