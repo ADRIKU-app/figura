@@ -31,7 +31,7 @@ public class Figura {
 		this.color = color;
 	}
 
-	public int calcularPerimetro() {
+	public double calcularPerimetro() {
 
 		return 0;
 
