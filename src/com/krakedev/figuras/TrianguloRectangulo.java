@@ -25,7 +25,7 @@ public class TrianguloRectangulo extends Figura {
 	@Override
 	public double calcularArea() {
 
-		return (catetoA * catetoB) / 2;
+		return (catetoA * catetoB) / 2.0;
 	}
 
 }

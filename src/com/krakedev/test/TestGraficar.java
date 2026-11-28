@@ -22,7 +22,7 @@ public class TestGraficar {
 		
 		Figura trianguloRectangulo = new TrianguloRectangulo("Triangulo Rectangulo", "Amarillo", 4, 8);
 		
-		Figura triangulo = new Triangulo("Triangulo", "Marrón", 3, 5, 7);
+		Figura triangulo = new Triangulo("Triangulo", "Marrón", 3, 3, 3);
 		
 		Figura hexagono = new Hexagono("Hexagono", "Blanco", 2);
 		
